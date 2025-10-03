@@ -1,4 +1,4 @@
-import { Leaf, Plus, Clock, Settings, User } from "lucide-react";
+import { Plus, Clock, Settings, User } from "lucide-react";
 import Image from "next/image";
 
 export default function SidebarKomponen() {
@@ -12,7 +12,7 @@ export default function SidebarKomponen() {
   return (
     <div className="fixed left-0 top-0 h-full w-16 bg-white border-r border-gray-200 flex flex-col items-center py-4 space-y-6">
       {/* Logo at the top of sidebar */}
-      <div className="mb-4">
+      <div className="mb-4 cursor-pointer" onClick={() => window.dispatchEvent(new Event("levana:home"))}>
         <Image src="/logo.png" alt="Logo" width={40} height={40} />
       </div>
 
@@ -29,12 +29,22 @@ export default function SidebarKomponen() {
               }`}
               title={item.label}
             >
-
               <IconComponent size={20} />
             </button>
           </div>
         );
       })}
+
+      {/* Clear history button (global event) */}
+      <div>
+        <button
+          onClick={() => window.dispatchEvent(new Event("levana:clear"))}
+          className="p-3 rounded-lg text-red-600 hover:bg-red-50"
+          title="Clear History"
+        >
+          Clear
+        </button>
+      </div>
     </div>
   );
 }
