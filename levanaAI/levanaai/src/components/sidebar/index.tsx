@@ -4,7 +4,7 @@ import Image from "next/image";
 export default function SidebarKomponen() {
   const sidebarItems = [
     { icon: Plus, label: "Tambah" },
-    { icon: Clock, label: "Jam" },
+    { icon: Clock, label: "Riwayat" },
     { icon: Settings, label: "Pengaturan" },
     { icon: User, label: "Profil" },
   ];
@@ -29,6 +29,7 @@ export default function SidebarKomponen() {
               }`}
               title={item.label}
             >
+
               <IconComponent size={20} />
             </button>
           </div>
