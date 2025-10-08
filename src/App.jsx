@@ -9,6 +9,7 @@ import ServicesPage from '@/pages/ServicesPage';
 import ServiceDetailPage from '@/pages/ServiceDetailPage';
 import AboutPage from '@/pages/AboutPage';
 import NewsPage from '@/pages/NewsPage';
+import NewsDetailPage from '@/pages/NewsDetailPage';
 import ContactPage from '@/pages/ContactPage';
 import AppointmentPage from '@/pages/AppointmentPage';
 import ConsultationPage from '@/pages/ConsultationPage';
@@ -36,6 +37,9 @@ function App() {
             <Route path="/layanan/:serviceId" element={<ServiceDetailPage />} />
             <Route path="/tentang-kami" element={<AboutPage />} />
             <Route path="/berita" element={<NewsPage />} />
+            <Route path="/berita/:id" element={<NewsDetailPage />} />
+            <Route path="/news" element={<NewsPage />} />
+            <Route path="/news/:id" element={<NewsDetailPage />} />
             <Route path="/kontak" element={<ContactPage />} />
             <Route path="/buat-janji" element={<AppointmentPage />} />
             <Route path="/konsultasi" element={<ConsultationPage />} />

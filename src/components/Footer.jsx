@@ -21,7 +21,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-black border-t border-gray-800/50">
+    <footer className="bg-black border-t border-gray-800/50 mt-20">
       <div className="container mx-auto px-4 py-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           <div className="space-y-6">
@@ -44,7 +44,7 @@ const Footer = () => {
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="h-5 w-5 text-yellow-400" />
-                <a href="tel:+628118381984" className="text-gray-300 text-sm hover-gold transition-colors">+62 811-838-1984</a>
+                <a href="tel:+6281122268888" className="text-gray-300 text-sm hover-gold transition-colors">+62 811-222-6888</a>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="h-5 w-5 text-yellow-400" />

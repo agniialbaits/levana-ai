@@ -67,11 +67,11 @@ const Navbar = () => {
             ))}
           </div>
 
-          <div className="hidden lg:flex items-center space-x-4">
-            <Link to="/konsultasi" className="btn-secondary">
+          <div className="hidden lg:flex items-center space-x-2">
+            <Link to="/konsultasi" className="!px-4 btn-secondary">
               Konsultasi Cepat
             </Link>
-            <Link to="/buat-janji" className="btn-primary">
+            <Link to="/buat-janji" className="!px-4 btn-primary">
               Buat Janji Temu
             </Link>
           </div>

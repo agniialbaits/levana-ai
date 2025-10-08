@@ -66,7 +66,7 @@ const ContactPage = () => {
     <>
       <Helmet>
         <title>Kontak Kami - Kutamaya Legal & Notary Services</title>
-        <meta name="description" content="Hubungi Kutamaya Legal & Notary Services di Sumedang untuk konsultasi hukum. Alamat: Jl. Kutamaya Ruko Perum GHI Blok A Nomor 03A. Telepon: +62 811-838-1984." />
+        <meta name="description" content="Hubungi Kutamaya Legal & Notary Services di Sumedang untuk konsultasi hukum. Alamat: Jl. Kutamaya Ruko Perum GHI Blok A Nomor 03A. Telepon: +62 811-222-6888." />
       </Helmet>
 
       <section className="pt-32 pb-20 bg-gradient-to-b from-black to-gray-900">
