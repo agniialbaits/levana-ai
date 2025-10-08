@@ -1,7 +1,7 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Helmet } from 'react-helmet';
+import { Helmet } from 'react-helmet-async';
 import { FileText, Home, Users, TrendingUp, Gavel, Scale, CheckCircle, ArrowLeft, Phone, Calendar } from 'lucide-react';
 import { useToast } from '@/components/ui/use-toast';
 

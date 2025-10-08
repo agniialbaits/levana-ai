@@ -1,7 +1,7 @@
 import React from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Helmet } from 'react-helmet';
+import { Helmet } from 'react-helmet-async';
 import { Calendar, User, ArrowLeft, Share2, Clock } from 'lucide-react';
 import { newsArticles } from '@/data/newsData';
 

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Helmet } from 'react-helmet';
+import { Helmet } from 'react-helmet-async';
 import { FileText, Home, Users, TrendingUp, Gavel, Scale, CheckCircle } from 'lucide-react';
 
 const ServicesPage = () => {
@@ -149,13 +149,13 @@ const ServicesPage = () => {
                     <div className="mt-8 flex flex-col sm:flex-row gap-3">
                       <Link 
                         to={`/layanan/${service.id}`}
-                        className="btn-primary text-center"
+                        className="btn-primary text-center z-10"
                       >
                         Detail Layanan
                       </Link>
                       <Link 
-                        to="/konsultasi"
-                        className="btn-secondary text-center"
+                        to="/buat-janji"
+                        className="btn-secondary text-center z-10"
                       >
                         Konsultasi Sekarang
                       </Link>

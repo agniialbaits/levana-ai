@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Helmet } from 'react-helmet';
+import { Helmet } from 'react-helmet-async';
 import { Award, Users, CheckCircle, Star, GraduationCap, Building, Heart, Target, Eye, HeartHandshake as Handshake } from 'lucide-react';
 
 const AboutPage = () => {

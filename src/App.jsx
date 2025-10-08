@@ -1,6 +1,6 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import { Helmet } from 'react-helmet';
+import { Helmet, HelmetProvider } from 'react-helmet-async';
 import { Toaster } from '@/components/ui/toaster';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -16,8 +16,9 @@ import ConsultationPage from '@/pages/ConsultationPage';
 
 function App() {
   return (
-    <Router>
-      <div className="min-h-screen bg-black">
+    <HelmetProvider>
+      <Router>
+        <div className="min-h-screen bg-black">
         <Helmet>
           <title>Kutamaya Legal & Notary Services - Solusi Hukum Terpercaya</title>
           <meta name="description" content="Dipandu oleh Dr. Hj. Aris Yulia, S.H., M.Kn., Notaris/PPAT dengan pengalaman lebih dari 10 tahun. Kami menyediakan layanan hukum, kenotariatan, dan pertanahan yang aman dan terpercaya." />
@@ -48,8 +49,9 @@ function App() {
         
         <Footer />
         <Toaster />
-      </div>
-    </Router>
+        </div>
+      </Router>
+    </HelmetProvider>
   );
 }
 
